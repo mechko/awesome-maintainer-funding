@@ -60,6 +60,7 @@ These platforms enable individuals and organizations to financially support open
 - [Open Source Collective](https://www.oscollective.org/) - Fiscal host enabling projects to receive and manage funds transparently
 - [Ko-fi](https://ko-fi.com) - Simple donation and membership platform for creators
 - [Patreon](https://www.patreon.com) - Membership platform for creators to get recurring funding from supporters
+- [Buy Me a Tokens](https://buymeatokens.com) - Open source platform for direct financial support to developers, expressed in AI token units, with GitHub README integrations
 
 # Market Places
 Brokerage of support and service contracts for FOSS maintainers. 
